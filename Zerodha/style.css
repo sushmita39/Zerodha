@@ -1,0 +1,21 @@
+.img1 {
+  width: 100px;
+  height: auto;
+}
+.img2 {
+  width: 500px;
+  height: auto;
+}
+button {
+  background: #007bff;
+  color: white;
+  border: none;
+  padding: 10px 25px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+nav a {
+  color: #000;
+  margin: 0 15px;
+  text-decoration: none;
+}
